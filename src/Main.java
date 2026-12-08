@@ -60,13 +60,13 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        // 1. Criar o tabuleiro
+        // Criar o tabuleiro
         Tabuleiro tabuleiro = ConfigurarTabuleiro.criarTabuleiro();
 
-        // 2. Criar a partida
+        // Criar a partida
         Partida partida = new Partida(tabuleiro);
 
-        // 3. Cadastrar os jogadores
+        // Cadastrar os jogadores
         System.out.println("=== MONOPOLY ===");
 
         System.out.print("Nome do primeiro jogador: ");
@@ -96,7 +96,7 @@ public class Main {
         partida.adicionarJogador(jogador1);
         partida.adicionarJogador(jogador2);
 
-        // 4. Criar os serviços
+        // Criar os serviços
         Banco banco = new Banco();
 
         PropriedadeService propriedadeService =
@@ -114,7 +114,7 @@ public class Main {
         PartidaService partidaService =
                 new PartidaService(contexto);
 
-        // 5. Iniciar a partida
+        // Iniciar a partida
         partida.iniciar();
 
         System.out.println("\nPartida iniciada!");
@@ -134,7 +134,7 @@ public class Main {
             rodada++;
         }
 
-        // 7. Exibir resultado parcial
+        // Exibir resultado parcial
         System.out.println("\n=== RESULTADO DA PARTIDA ===");
 
         for (Jogador jogador : partida.getJogadores()) {
